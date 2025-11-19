@@ -1,2 +1,6 @@
-# Crypto-Price-Ticker
-A simple web widget that displays the live price of Bitcoin and Ethereum. Why it helps: It flags your account as interested in "Crypto" and "Web3".
+#  Simple Crypto Price Ticker
+
+## Description
+A lightweight, zero-dependency web widget that fetches live cryptocurrency prices (BTC & ETH) using the CoinGecko API.
+
+
